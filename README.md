@@ -20,6 +20,7 @@ Medellín, Colombia · Open to remote, or on-site in Medellín
 - **AI Engineering:** LLM tooling, agentic workflows, Claude Code, Cursor
 
 ## Open source
+- **[Backend Agentic Playbook](https://github.com/gemr1423-dev/backend-agentic-playbook):** templates, rules and a tested Stop hook for using Claude Code and Cursor on production .NET and Java backends.
 - Recent report: [paperclipai/paperclip#26053](https://github.com/paperclipai/paperclip/issues/26053) (container recreation leaving `claude_local` runs stuck in `running`).
 
 ## Connect
